@@ -1,0 +1,11 @@
+[project]
+name = "tus"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "great-tables>=0.20.0",
+    "polars>=1.38.1",
+    "pyjanitor>=0.32.16",
+]
