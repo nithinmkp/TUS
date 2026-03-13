@@ -2,7 +2,7 @@
 from pathlib import Path
 import sys
 
-sys.path.insert(0, str(Path("Codes/Python").resolve()))  # Parent of utils/
+sys.path.insert(0, str(Path("src/python").resolve()))  # Parent of utils/
 
 # 1. Third-party imports (alphabetical)
 import polars as pl
@@ -14,7 +14,7 @@ from great_tables import GT
 import utils.tus_calculations as tus_calcs
 
 # Paths
-raw = Path("Data/raw")
+raw = Path("data/raw")
 
 # create TUS india data
 india_df = tus_calcs.build_timeuse_by_state(raw / "personal.csv")

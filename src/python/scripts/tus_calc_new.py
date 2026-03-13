@@ -5,7 +5,7 @@ import polars.selectors as cs
 from great_tables import GT
 
 # Load data
-df = pl.scan_csv("personal.csv", infer_schema=False).clean_names()
+df = pl.scan_csv("data/raw/personal.csv", infer_schema=False).clean_names()
 
 # Some data cleaning
 df = (

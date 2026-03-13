@@ -1,4 +1,4 @@
-india_df = build_timeuse_by_state("personal.csv")
+india_df = build_timeuse_by_state("data/raw/personal.csv")
 india_gender_marital_df = pivot_timeuse(
     india_df, group_cols=["gender", "marital_status"]
 )
@@ -106,9 +106,3 @@ time_poverty_df = compute_time_poverty(tus_df=india_df)
 
 full_df = india_df.collect().join(time_poverty_df, on=["pid", "age"], how="left")
 full_df.columns
-
-full_df.select(
-    ["hhid", "pid"] + [c for c in full_df.columns if c not in ["pid", "hhid"]]
-)
-
-full_df.write_parquet("india_timeuse_full.parquet")

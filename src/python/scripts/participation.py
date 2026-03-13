@@ -1,7 +1,7 @@
 import polars as pl
 import janitor.polars
 
-df = pl.scan_csv("personal.csv", infer_schema=False).clean_names()
+df = pl.scan_csv("data/raw/personal.csv", infer_schema=False).clean_names()
 
 df = (
     df.with_columns(hhid=pl.col("fsu_serial_no") + pl.col("sample_hh_no"))

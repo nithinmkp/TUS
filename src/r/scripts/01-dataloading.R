@@ -25,7 +25,7 @@
 
 # 0. SETUP ====================================================================
 # source Functions
-source("Codes/R/functions/functions.R")
+source("src/r/functions/functions.R")
 # Packages
 if (!requireNamespace("pacman", quietly = TRUE)) {
   install.packages("pacman")
@@ -41,9 +41,9 @@ pacman::p_load(
   here
 )
 # File Paths
-raw <- here("Data", "raw")
-inter <- here("Data", "inter")
-clean <- here("Data", "clean")
+raw <- here("data", "raw")
+inter <- here("data", "intermediate")
+clean <- here("data", "clean")
 
 # 1. DATA LOADING =============================================================
 
