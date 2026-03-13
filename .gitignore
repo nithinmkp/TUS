@@ -25,9 +25,9 @@ data/clean/
 Data/
 
 # ── Outputs ───────────────────────────────────────────────────────────────────
-outputs/figures/
-outputs/tables/
-# keep tracked outputs (e.g. summary tables committed intentionally)
+# Commit outputs intentionally; uncomment lines below to ignore generated files
+# outputs/figures/
+# outputs/tables/
 
 # ── Stata ─────────────────────────────────────────────────────────────────────
 *.dta

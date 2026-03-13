@@ -21,7 +21,6 @@ india_df = tus_calcs.build_timeuse_by_state(raw / "personal.csv")
 india_gender_marital_df = tus_calcs.pivot_timeuse(
     india_df, group_cols=["gender", "marital_status"]
 )
-india_gender_df = tus_calcs.pivot_timeuse(india_df, group_cols=None)
 
 
 actgrp_lbl = {
@@ -44,7 +43,7 @@ marital_lbl = {
     "4": "Divorsed",
 }
 labels = [gender_lbl, marital_lbl]
-india_gender_marital_tus = tus_calcs.tus_stats(
+india_gender_marital_tus = tus_calcs.tus_stats_group(
     india_gender_marital_df,
     group_cols=["gender", "marital_status"],
     value_col_label=actgrp_lbl,
@@ -60,6 +59,4 @@ test_df = tus_calcs.tus_stats_group(
     value_col_label=actgrp_lbl,
 )
 
-test_df2 = tus_calcs.tus_stats_group(
-    wide_df=india_gender_df, measure="participation", group_cols=None
-)
+print(test_df)
